@@ -1,4 +1,4 @@
-Programming Naming rules
+Naming convention
 - camelCase
 
 Github Commit rules
